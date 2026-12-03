@@ -1,10 +1,10 @@
 // Cover letter in the approved writer-style layout (1 Dec 2026). Change COMPANY and ADDRESS_LINES only, then rebuild.
 // Run in this folder: NODE_PATH="../../project-files/node_modules" node build_cover_letter.js
-const COMPANY = "CITY AI ACCT Sdn Bhd";
+const COMPANY = "Oriental Property Management Sdn Bhd";
 // Address slot: up to 3 lines (the build stops if more). Keeps the letter on one page.
-const ADDRESS_LINES = ['E-07-08, Plaza Mont Kiara', 'No. 2 Jalan Kiara', '50480 Kuala Lumpur'];
+const ADDRESS_LINES = ['D52A-1, Plaza Usahawan', 'Jalan Danau Niaga 1, Taman Danau Kota', '53300 Setapak, Kuala Lumpur'];
 if (ADDRESS_LINES.length > 3) throw new Error('Company address is more than 3 lines; shorten it so the letter stays on 1 page');
-const DATE = '1 December 2026';
+const DATE = '2 December 2026';
 const TITLE = "an AI Engineer Internship";
 const fs = require('fs');
 const { Document, Packer, Paragraph, TextRun, AlignmentType, ExternalHyperlink } = require('docx');

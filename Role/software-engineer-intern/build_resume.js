@@ -118,6 +118,7 @@ hk.forEach((x,i)=>out.push(bl(x,{keepNext:i<hk.length-1})));
 
 out.push(sec('CERTIFICATIONS'));
 const certs=[
+h('Jr Penetration Tester Certificate: ','TryHackMe (Dec 2026 – Dec 2029 | Credential ID: THM-D85J0AG0CY)'),
 h('Agentic AI Security Certificate: ','TryHackMe (Nov 2026 – Nov 2029 | Credential ID: THM-ZBAZER0HSB)'),
 h('AI Security Certificate: ','TryHackMe (Nov 2026 – Nov 2029 | Credential ID: THM-QZGD6DC5MI)')];
 certs.forEach((x,i)=>out.push(bl(x,{keepNext:i<certs.length-1})));

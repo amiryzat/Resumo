@@ -2,6 +2,23 @@
 
 ## Current state (start here; this wins over older notes below)
 
+### Jr Penetration Tester certificate (3 Dec 2026): added to all 6 resumes
+- TryHackMe, Dec 2026 to Dec 2029, THM-D85J0AG0CY, listed first (newest first) in Certifications. Added to `profile.md` Part 2 and the MIT guide (Part C). Resumes now list 3 certificates (the "two TryHackMe certificates only" note is outdated).
+- Rebuilt and exported: Software Developer, AI Developer, Software Engineer, General, AI Engineer (all in `Role/`) and `Resume Revised Shorten Times` (root). Each scratch build matched the saved .docx first (no hand edits). Each PDF: 2 pages, Times New Roman, 3 links. Page 2 not viewed (no PDF viewer tools installed); the change is the last section only.
+- Backups: `old/backup/* (before Jr Pen Tester cert 3Dec).*` (docx, pdf, build scripts).
+- Existing Gmail drafts keep the old resume copies. New drafts get the new one. Not re-drafted.
+- Also noticed 3 Dec, not in earlier notes: SD cover letter script now prints the name in capitals (backup in `old/backup/cover-letter-name-caps-before-2Dec/`; its PDF may not match the .docx, unchecked); `Role/dynamic-technology-lab-software-engineer/` was deleted.
+
+### BD Agriculture and Oriental Property (2 Dec 2026): 2 drafts, not sent or scheduled
+- AI Engineer letter (`Role/ai-engineer/`) edited once per company (date now 2 December 2026): BD Agriculture (Malaysia) Sdn Bhd, recruitment@bigdutchman.com, No. 9, Persiaran Astana/KU2, Bandar Bukit Raja, 41050 Klang, Selangor (verified current recruitment email, user). Then Oriental Property Management Sdn Bhd, corp@opmas.my, D52A-1, Plaza Usahawan, Jalan Danau Niaga 1, Taman Danau Kota, 53300 Setapak, Kuala Lumpur (general email, not verified for applications: confirm before sending). The letter file now names Oriental.
+- Gmail drafts, 6 files given each, duration sentence included: BD r-7536036142638915584, Oriental r-2089672293046334698. Sheet rows 58 and 59, Draft. PDFs 1 page, Times New Roman, 3 links.
+- Duplicate check: none in Gmail or the Sheet. An unrelated "TEST - do not send" draft (r-2752021704835676943, no recipient) is in Gmail from the Codex setup test: delete only with the user's yes.
+
+### IJM Corporation Berhad (1 Dec 2026): done up to draft
+- internship@ijm.com, General resume and General letter (user: use General when the role matches no folder). Wording "an internship", no job title. Gmail draft r-6834566527371834511 (6 files given), not sent or scheduled. Sheet row 54, Draft.
+- `Role/general/` letter and build script now name IJM (title and first line no longer say Software Engineer). Reset or replace before the next General use.
+- A second copy of the project, `../Codex Resumo/`, has its own AGENTS.md for Codex (same Gmail and Sheet). Its IJM PDF was exported there too: do not make a second IJM draft in Codex.
+
 ### Government batch (1 Dec 2026): 4 drafts + KKR tracked, not drafted
 - Drafts (Software Engineer letter, 6 files, not sent or scheduled, Sheet rows 49 to 52 Draft), all with the duration-flexibility sentence: MOSTI (hr_training@mosti.gov.my, Aras 5, Blok C4, Kompleks C, Pusat Pentadbiran Kerajaan Persekutuan, 62662 Putrajaya; apply at least two months earlier, check the deadline), Jabatan Perikanan Malaysia (norjannah@dof.gov.my, No. 30, Persiaran Perdana, Presint 4, 62628 Putrajaya), Perbadanan Putrajaya (ppjonline@ppj.gov.my, Kompleks Perbadanan Putrajaya, 24 Persiaran Perdana, Presint 3, 62675 Putrajaya; user says no current internship ad found, so confirm before sending), Pejabat Daerah dan Tanah Manjung (pdtmanjung@perak.gov.my, Kompleks Pentadbiran Daerah Manjung, 32040 Seri Manjung, Perak; availability must be confirmed).
 - KKR (Kementerian Kerja Raya Malaysia): apply only via internship.kkr.gov.my, no email, so no draft. Sheet row 53 "Not sent".

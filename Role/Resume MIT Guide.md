@@ -182,6 +182,7 @@ Final-year Computer Science student (CGPA 3.86) at UiTM Tapah who builds full-st
 
 ### CERTIFICATIONS
 
+- **Jr Penetration Tester Certificate:** TryHackMe (Dec 2026 – Dec 2029 \| Credential ID: THM-D85J0AG0CY)
 - **Agentic AI Security Certificate:** TryHackMe (Nov 2026 – Nov 2029 \| Credential ID: THM-ZBAZER0HSB)
 - **AI Security Certificate:** TryHackMe (Nov 2026 – Nov 2029 \| Credential ID: THM-QZGD6DC5MI)
 

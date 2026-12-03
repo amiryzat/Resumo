@@ -446,6 +446,7 @@ So the drop from the 68 s design figure to 18 s comes from shortening the window
 
 ## Certificates
 - Additional certificate not in Part 1: **Agentic AI Security Certificate**, TryHackMe, November 2026 to November 2029, Credential ID: THM-ZBAZER0HSB.
+- Additional certificate (added 3 Dec 2026): **Jr Penetration Tester Certificate**, TryHackMe, issued December 2026, expires December 2029, Credential ID: THM-D85J0AG0CY (pasted by me from the certificate page; the file itself not seen).
 - Check the Cursor certificate: the table in Part 1 says "Winner of the Lindy track", while the result is 2nd Place.
 
 ## References

@@ -18,7 +18,7 @@ const bullet = (label, text) => new Paragraph({
 });
 
 const children = [
-  P('Mohamad Amir Izzat Bin Rosdi', { alignment: AlignmentType.CENTER, spacing: { after: 0 } }, { bold: true, size: 44, smallCaps: true }),
+  P('MOHAMAD AMIR IZZAT BIN ROSDI', { alignment: AlignmentType.CENTER, spacing: { after: 0 } }, { bold: true, size: 44 }),
   new Paragraph({
     alignment: AlignmentType.CENTER, spacing: { after: 320 },
     children: [new TextRun({ text: 'Manjung, Perak | +6011-3165-2074', size: 22 }),
